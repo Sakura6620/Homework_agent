@@ -1,0 +1,32 @@
+# Multi-Agent Framework
+autogen-agentchat>=0.4
+autogen-ext[openai]>=0.4
+pyautogen>=0.2
+
+# LLM API Clients
+openai>=1.0
+dashscope>=1.20
+
+# Math / Numerical Verification
+sympy>=1.12
+numpy>=1.24
+
+# Image Processing
+Pillow>=10.0
+
+# Configuration & Environment
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Logging
+loguru>=0.7
+
+# HTTP & Async
+httpx>=0.25
+aiohttp>=3.9
+
+# Utilities
+rich>=13.0
+
+# Web UI
+gradio>=4.0

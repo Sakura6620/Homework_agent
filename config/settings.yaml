@@ -1,0 +1,31 @@
+model:
+  qwen_vl:
+    api_key_env: "QWEN_API_KEY"
+    model_name: "qwen3-vl-plus"
+    base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    timeout: 120
+    max_retries: 3
+
+  deepseek:
+    api_key_env: "DEEPSEEK_API_KEY"
+    model_name: "deepseek-v4-pro"
+    base_url: "https://api.deepseek.com"
+    timeout: 120
+    max_retries: 3
+
+  glm_4v:
+    api_key_env: "GLM_API_KEY"
+    model_name: "glm-4v"
+    base_url: "https://open.bigmodel.cn/api/paas/v4"
+    timeout: 60
+    max_retries: 3
+
+logging:
+  level: "INFO"
+  dir: "logs"
+  rotation: "10 MB"
+
+orchestrator:
+  max_rounds: 10
+  save_history: true
+  history_dir: "logs/conversations"

@@ -1,0 +1,23 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+
+# Conda
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime PID file (managed by app.py / start.bat)
+.app.pid
+
